@@ -1,0 +1,13 @@
+{
+  "name": "manav-portfolio",
+  "version": "1.0.0",
+  "description": "Personal portfolio of Manav Wagh — CS Student & Aspiring Software Engineer",
+  "scripts": {
+    "start": "npx serve . --listen 3000",
+    "dev": "npx live-server --port=3000 --open=index.html",
+    "build": "echo \"Static site — no build step required. Deploy the folder as-is.\""
+  },
+  "keywords": ["portfolio", "web", "html", "css", "javascript"],
+  "author": "Manav Wagh <waghmanav5493@gmail.com>",
+  "license": "MIT"
+}

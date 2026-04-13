@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manav Wagh | Portfolio</title>
+    <meta name="description" content="Portfolio of Manav Wagh — Computer Science student, aspiring software engineer skilled in C++, Python, Web Development & AI/ML.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cursor Glow -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>MW<span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <a href="#contact" class="nav-cta">Hire Me</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <!-- Aurora Blobs -->
+        <div class="aurora">
+            <div class="aurora-blob blob-1"></div>
+            <div class="aurora-blob blob-2"></div>
+            <div class="aurora-blob blob-3"></div>
+        </div>
+        <!-- Constellation Canvas -->
+        <canvas id="constellation" class="constellation-canvas"></canvas>
+        <div class="hero-bg-grid"></div>
+        <div class="hero-content">
+            <div class="hero-badge animate-in">
+                <span class="badge-dot"></span>
+                Open to Internship Opportunities
+            </div>
+            <h1 class="hero-title animate-in delay-1">
+                Hi, I'm <span class="gradient-text">Manav Wagh</span>
+            </h1>
+            <p class="hero-subtitle animate-in delay-2">
+                <span id="typewriter"></span><span class="cursor-blink">|</span>
+            </p>
+            <p class="hero-description animate-in delay-3">
+                B.Tech CS student at VIT Bhopal crafting efficient solutions with <strong>C++</strong>, <strong>Python</strong>, and modern <strong>Web Technologies</strong>. Passionate about building software that makes a difference.
+            </p>
+            <div class="hero-actions animate-in delay-4">
+                <a href="#projects" class="btn btn-primary">
+                    <i class="fas fa-rocket"></i> View My Work
+                </a>
+                <a href="#contact" class="btn btn-outline">
+                    <i class="fas fa-paper-plane"></i> Get In Touch
+                </a>
+            </div>
+            <div class="hero-stats animate-in delay-5">
+                <div class="stat">
+                    <span class="stat-number" data-target="100">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">LeetCode Problems</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-target="10">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Projects Built</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-target="2">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Tech Stacks</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator animate-in delay-5">
+            <div class="mouse">
+                <div class="mouse-wheel"></div>
+            </div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-user"></i> About Me</span>
+                <h2 class="section-title">Turning Ideas Into <span class="gradient-text">Code</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-card glass-card">
+                    <div class="about-icon"><i class="fas fa-code"></i></div>
+                    <h3>Developer</h3>
+                    <p>Building efficient algorithms and data structures with C++ and Python. Consistent problem solver on LeetCode with a focus on optimized solutions.</p>
+                </div>
+                <div class="about-card glass-card">
+                    <div class="about-icon"><i class="fas fa-globe"></i></div>
+                    <h3>Web Enthusiast</h3>
+                    <p>Creating functional and responsive web applications using modern frameworks. Passionate about clean UI/UX and seamless user experiences.</p>
+                </div>
+                <div class="about-card glass-card">
+                    <div class="about-icon"><i class="fas fa-brain"></i></div>
+                    <h3>AI/ML Explorer</h3>
+                    <p>Diving deep into Machine Learning concepts and exploring how artificial intelligence can solve real-world problems at scale.</p>
+                </div>
+                <div class="about-card glass-card">
+                    <div class="about-icon"><i class="fas fa-camera"></i></div>
+                    <h3>Visual Storyteller</h3>
+                    <p>Bringing a creative perspective to technical environments through photography. I believe visual storytelling is a powerful tool for showcasing achievements.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section section-dark" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-cogs"></i> Skills & Tools</span>
+                <h2 class="section-title">My Technical <span class="gradient-text">Arsenal</span></h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 class="skill-cat-title"><i class="fas fa-laptop-code"></i> Programming</h3>
+                    <div class="skill-items">
+                        <div class="skill-chip">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++"> C++
+                        </div>
+                        <div class="skill-chip">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python"> Python
+                        </div>
+                        <div class="skill-chip">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java"> Java
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="skill-cat-title"><i class="fas fa-paint-brush"></i> Frontend</h3>
+                    <div class="skill-items">
+                        <div class="skill-chip">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5"> HTML5
+                        </div>
+                        <div class="skill-chip">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3"> CSS3
+                        </div>
+                        <div class="skill-chip">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript"> JavaScript
+                        </div>
+                        <div class="skill-chip">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React"> React
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="skill-cat-title"><i class="fas fa-server"></i> Backend & Tools</h3>
+                    <div class="skill-items">
+                        <div class="skill-chip">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js"> Node.js
+                        </div>
+                        <div class="skill-chip">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="FastAPI"> FastAPI
+                        </div>
+                        <div class="skill-chip">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git"> Git
+                        </div>
+                        <div class="skill-chip">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub"> GitHub
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="skill-cat-title"><i class="fas fa-database"></i> Data & AI/ML</h3>
+                    <div class="skill-items">
+                        <div class="skill-chip">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL"> MySQL
+                        </div>
+                        <div class="skill-chip">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy"> NumPy
+                        </div>
+                        <div class="skill-chip">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas"> Pandas
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Soft Skills -->
+            <div class="soft-skills-row">
+                <div class="soft-skill">
+                    <i class="fas fa-clock"></i>
+                    <span>Time Management</span>
+                </div>
+                <div class="soft-skill">
+                    <i class="fas fa-users"></i>
+                    <span>Team Collaboration</span>
+                </div>
+                <div class="soft-skill">
+                    <i class="fas fa-comments"></i>
+                    <span>Communication</span>
+                </div>
+                <div class="soft-skill">
+                    <i class="fas fa-bullhorn"></i>
+                    <span>Public Relations</span>
+                </div>
+                <div class="soft-skill">
+                    <i class="fas fa-lightbulb"></i>
+                    <span>Problem Solving</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section" id="education">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-graduation-cap"></i> Education</span>
+                <h2 class="section-title">Academic <span class="gradient-text">Journey</span></h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card glass-card">
+                        <div class="timeline-badge">2023 – 2027</div>
+                        <h3>B.Tech in Computer Science & Engineering</h3>
+                        <p class="timeline-institution">
+                            <i class="fas fa-university"></i> Vellore Institute of Technology, Bhopal
+                        </p>
+                        <ul class="timeline-highlights">
+                            <li>Focused coursework in Data Structures, Algorithms, and Machine Learning</li>
+                            <li>Active participation in coding competitions and hackathons</li>
+                            <li>Building real-world projects alongside academics</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section section-dark" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-folder-open"></i> Projects</span>
+                <h2 class="section-title">Featured <span class="gradient-text">Work</span></h2>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card glass-card reveal">
+                    <div class="project-header">
+                        <div class="project-icon"><i class="fas fa-hotel"></i></div>
+                        <div class="project-links">
+                            <a href="https://github.com/manavwagh/StaySmart" target="_blank" title="GitHub Repository"><i class="fab fa-github"></i></a>
+                            <a href="#" title="Live Demo" class="disabled"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title"><a href="https://github.com/manavwagh/StaySmart" target="_blank">StaySmart — Hotel Management System</a></h3>
+                    <p class="project-desc">Full-stack hotel management platform with room discovery, booking engine, user authentication, and integrated payment gateway using FastAPI & SQLAlchemy.</p>
+                    <div class="project-tags">
+                        <span>Python</span><span>FastAPI</span><span>SQLAlchemy</span><span>JavaScript</span><span>HTML/CSS</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="https://github.com/manavwagh/StaySmart" target="_blank" class="project-link-btn">
+                            View Repository <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card reveal">
+                    <div class="project-header">
+                        <div class="project-icon"><i class="fas fa-hand-sparkles"></i></div>
+                        <div class="project-links">
+                            <a href="https://github.com/manavwagh/AI-Brightness-Controller" target="_blank" title="GitHub Repository"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title"><a href="https://github.com/manavwagh/AI-Brightness-Controller" target="_blank">AI Brightness Controller</a></h3>
+                    <p class="project-desc">Python-based real-time screen brightness controller using hand gesture recognition via MediaPipe and OpenCV with an object-oriented architecture.</p>
+                    <div class="project-tags">
+                        <span>Python</span><span>OpenCV</span><span>MediaPipe</span><span>AI/ML</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="https://github.com/manavwagh/AI-Brightness-Controller" target="_blank" class="project-link-btn">
+                            View Repository <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card reveal">
+                    <div class="project-header">
+                        <div class="project-icon"><i class="fas fa-chart-line"></i></div>
+                        <div class="project-links">
+                            <a href="https://github.com/manavwagh/LeetCode-DSA-Practice" target="_blank" title="GitHub Repository"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title"><a href="https://github.com/manavwagh/LeetCode-DSA-Practice" target="_blank">LeetCode DSA Practice</a></h3>
+                    <p class="project-desc">Consistent problem-solving practice covering arrays, linked lists, trees, graphs, dynamic programming, and greedy algorithms with optimized solutions.</p>
+                    <div class="project-tags">
+                        <span>C++</span><span>DSA</span><span>Algorithms</span><span>Problem Solving</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="https://github.com/manavwagh/LeetCode-DSA-Practice" target="_blank" class="project-link-btn">
+                            View Repository <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card reveal">
+                    <div class="project-header">
+                        <div class="project-icon"><i class="fas fa-camera-retro"></i></div>
+                        <div class="project-links">
+                            <a href="#" title="Portfolio" class="disabled"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title"><a href="#">Photography Portfolio</a></h3>
+                    <p class="project-desc">Creative photography collection showcasing visual storytelling — capturing moments, events, and brand stories through a unique artistic lens.</p>
+                    <div class="project-tags">
+                        <span>Photography</span><span>Visual Design</span><span>Storytelling</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="#" class="project-link-btn disabled">
+                            Coming Soon <i class="fas fa-lock"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card reveal">
+                    <div class="project-header">
+                        <div class="project-icon"><i class="fas fa-robot"></i></div>
+                        <div class="project-links">
+                            <a href="https://github.com/manavwagh/PrepAI" target="_blank" title="GitHub Repository"><i class="fab fa-github"></i></a>
+                            <a href="#" title="Live Demo" class="disabled"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title"><a href="https://github.com/manavwagh/PrepAI" target="_blank">PrepAI — AI Interview Preparation Platform</a></h3>
+                    <p class="project-desc">Full-stack AI-powered interview prep platform for college students featuring mock interviews with voice transcription via Deepgram, AI-generated roadmaps, user authentication, and a subscription model with UPI payment integration.</p>
+                    <div class="project-tags">
+                        <span>Python</span><span>FastAPI</span><span>React</span><span>MongoDB</span><span>Deepgram</span><span>AI/ML</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="https://github.com/manavwagh/PrepAI" target="_blank" class="project-link-btn">
+                            View Repository <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA / Contact Section -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-envelope"></i> Contact</span>
+                <h2 class="section-title">Let's Build Something <span class="gradient-text">Together</span></h2>
+                <p class="section-subtitle">I'm currently looking for internship opportunities. If you have a position that matches my skills, I'd love to connect!</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-cards">
+                    <a href="mailto:waghmanav5493@gmail.com" class="contact-card glass-card" id="contactEmail">
+                        <div class="contact-card-icon"><i class="fas fa-envelope"></i></div>
+                        <h3>Email</h3>
+                        <p>waghmanav5493@gmail.com</p>
+                    </a>
+                    <a href="tel:+919028628596" class="contact-card glass-card" id="contactPhone">
+                        <div class="contact-card-icon"><i class="fas fa-phone"></i></div>
+                        <h3>Phone</h3>
+                        <p>+91 90286 28596</p>
+                    </a>
+                    <div class="contact-card glass-card" id="contactLocation">
+                        <div class="contact-card-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <h3>Location</h3>
+                        <p>Jalgaon, Maharashtra, India</p>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper glass-card">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="formName" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="formEmail" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="formSubject" placeholder="Subject">
+                        </div>
+                        <div class="form-group">
+                            <textarea id="formMessage" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full" id="formSubmit">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <div class="social-links">
+                <a href="https://github.com/manavwagh" target="_blank" class="social-link" id="socialGithub" title="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/" target="_blank" class="social-link" id="socialLinkedin" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://leetcode.com/" target="_blank" class="social-link" id="socialLeetcode" title="LeetCode"><i class="fas fa-code"></i></a>
+                <a href="mailto:waghmanav5493@gmail.com" class="social-link" id="socialEmail" title="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 Manav Wagh. All rights reserved.</p>
+                <p class="footer-tagline">Designed & Built with <span class="heart">&hearts;</span> by Manav</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
